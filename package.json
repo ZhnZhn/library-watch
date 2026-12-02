@@ -44,7 +44,7 @@
     "@pmmmwh/react-refresh-webpack-plugin": "^0.6.3",
     "@rspack/cli": "^2.3.4",
     "@rspack/core": "^2.3.4",
-    "@rspack/dev-server": "^2.2.2",
+    "@rspack/dev-server": "^2.2.3",
     "@rspack/plugin-react-refresh": "^2.0.3",
     "@rstest/core": "^0.12.6",
     "@swc/helpers": "^0.5.24",
@@ -61,7 +61,6 @@
   },
   "overrides": {
     "glob": "~14.0.3",
-    "minimatch": "~11.0.3",
     "uuid": "~14.0.0"
   },
   "jest": {
