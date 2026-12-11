@@ -1,10 +1,9 @@
 "use strict"
 
 const path = require("path")
-, HtmlWebpackPlugin = require("html-webpack-plugin")
+, HtmlRspackPlugin = require("html-rspack-plugin")
 , babelConfig = require("./babel.config")
 , { rspack } = require("@rspack/core");
-
 
 module.exports = {
   mode: "production",
@@ -50,8 +49,8 @@ module.exports = {
     modules: ["node_modules"],
     extensions: [".js", ".jsx"]    
   },
-  plugins : [    
-    new HtmlWebpackPlugin({
+  plugins : [          
+    new HtmlRspackPlugin({ 
       minify: false,
       filename: path.resolve("index.html"),
       template: path.resolve("template", "index.ejs"),
