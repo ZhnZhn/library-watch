@@ -40,7 +40,7 @@
     "@babel/plugin-transform-runtime": "^7.29.18",
     "@babel/preset-env": "^7.29.17",
     "@babel/preset-react": "^7.29.17",
-    "@biomejs/biome": "^2.6.10",
+    "@biomejs/biome": "^2.6.11",
     "@pmmmwh/react-refresh-webpack-plugin": "^0.6.3",
     "@rspack/cli": "^2.3.4",
     "@rspack/core": "^2.3.4",
@@ -58,10 +58,6 @@
     "terser-webpack-plugin": "^5.6.1",
     "webpack": "^5.113.0",
     "webpack-cli": "^7.3.1"
-  },
-  "overrides": {
-    "glob": "~14.0.3",
-    "uuid": "~14.0.0"
   },
   "jest": {
     "roots": [
