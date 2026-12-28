@@ -13,7 +13,7 @@ const ShowHide = ({
     <div
        ref={refEl}
        role="presentation"
-       aria-hidden={isShow}
+       aria-hidden={!isShow}
        className={className}
        style={{...style, ..._style}}
        onKeyDown={onKeyDown}
