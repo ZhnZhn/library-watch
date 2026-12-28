@@ -28,7 +28,7 @@
   },
   "dependencies": {
     "@babel/runtime": "^7.29.20",
-    "chart.js": "^4.6.3",
+    "chart.js": "^4.6.4",
     "raven-js": "^3.27.2",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
