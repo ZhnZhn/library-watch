@@ -34,13 +34,13 @@
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@babel/core": "^7.29.20",
+    "@babel/core": "^7.29.21",
     "@babel/eslint-parser": "^7.29.20",
     "@babel/plugin-transform-react-jsx": "^7.29.17",
     "@babel/plugin-transform-runtime": "^7.29.20",
     "@babel/preset-env": "^7.29.20",
     "@babel/preset-react": "^7.29.17",
-    "@biomejs/biome": "^2.6.11",
+    "@biomejs/biome": "^2.6.12",
     "@pmmmwh/react-refresh-webpack-plugin": "^0.6.3",
     "@rspack/cli": "^2.3.7",
     "@rspack/core": "^2.3.7",
