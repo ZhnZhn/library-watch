@@ -4,7 +4,7 @@ import {
   crRgbaBgColor,
   crBarConfig,
   crLinearScale
-} from "../charts/ChartConfigFactories";
+} from "../charts/ChartConfigFn";
 
 import fNpm from "./fNpm";
 

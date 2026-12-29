@@ -1,7 +1,7 @@
 import useToggle from '../../hooks/useToggle';
 import { useItemMenuMoreToTop } from '../useItemMenuMore';
 
-import { fLineConfigs } from '../../charts/ChartConfigFactories';
+import { crLineConfigs } from '../../charts/ChartConfigFn';
 import { ChartComponent} from '../../charts/ChartComponent';
 
 import Caption from '../ItemCaption';
@@ -51,7 +51,7 @@ const CrateDownloads = ({
     MenuMoreEl,
     BtMenuMoreEl
   ] = useItemMenuMoreToTop(onMoveToTop)
-  , _lineChartConfig = fLineConfigs({
+  , _lineChartConfig = crLineConfigs({
     labels,
     data
   });

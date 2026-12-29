@@ -3,7 +3,7 @@ import { CL_BT_ITEM } from '../styleFn';
 import useToggle from '../hooks/useToggle';
 import { useItemMenuMoreToTop } from './useItemMenuMore';
 
-import { fLineConfigs } from '../charts/ChartConfigFactories'
+import { crLineConfigs } from '../charts/ChartConfigFn';
 
 import ShowHide from '../zhn/ShowHide';
 import { ChartComponent } from '../charts/ChartComponent';
@@ -28,7 +28,7 @@ const _crChartConfig = (
   labels,
   data
 ) => {
-  const _lineChartConfig = fLineConfigs({ labels, data })
+  const _lineChartConfig = crLineConfigs({ labels, data })
   , _numSeries = _lineChartConfig.datasets.length
   , _height = 150 + Math.floor(_numSeries / 5) * 16;
   return [_lineChartConfig, _height];

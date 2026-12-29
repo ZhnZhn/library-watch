@@ -1,4 +1,4 @@
-import { crLinearScale } from "../charts/ChartConfigFactories";
+import { crLinearScale } from "../charts/ChartConfigFn";
 import NpmDownloads from "../items/npm/NpmDownloads";
 
 const _crElementPropsDf = () => ({

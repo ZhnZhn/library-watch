@@ -4,7 +4,7 @@ import { useCallback } from '../../uiApi';
 import useToggle from '../../hooks/useToggle';
 import { useItemMenuMoreToTop } from '../useItemMenuMore';
 
-import { fLineConfig } from '../../charts/ChartConfigFactories';
+import { crLineConfig } from '../../charts/ChartConfigFn';
 
 import ShowHide from '../../zhn/ShowHide';
 import { ChartComponent } from '../../charts/ChartComponent';
@@ -81,7 +81,7 @@ const NpmDownloads = ({
   }, [])
   // requestType, packageName, sumDownloads, toDate, onWatchItem
   /*eslint-enable react-hooks/exhaustive-deps */
-  , _lineChartConfig = chartConfig || fLineConfig({ labels, data });
+  , _lineChartConfig = chartConfig || crLineConfig({ labels, data });
 
   return (
     <Item>

@@ -50,7 +50,7 @@ const _crDataset = ({
   };
 };
 
-export const fLineConfig = ({
+export const crLineConfig = ({
   labels=["1", "2"],
   data=[0, 0]
 }) => ({
@@ -58,7 +58,7 @@ export const fLineConfig = ({
   datasets: [_crDataset({ data })]
 })
 
-export const fLineConfigs = ({
+export const crLineConfigs = ({
   labels=["1", "2"],
   data=[[0, 0]],
   numVisible=5
